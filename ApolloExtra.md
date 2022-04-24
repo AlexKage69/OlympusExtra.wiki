@@ -15,6 +15,7 @@ Apollo's signature cast is **Flash Bomb**: After detonating, inflict **Blind** o
 | Blinding Flourish          | Your **Special** deals more damage and inflicts **Blind**.                             |
 | Radiant Dash               | Your **Dash** creates a circle of light that damages foes and inflicts **Blind**.      | 
 | Blinding Bomb              | Your **Cast** launches a **Flash Bomb**.                                               |
+| Apollo's Aid               | Your **Call** fires a beam while **Invulnerable** for a few seconds.                   |
 | Melodic Concert            | Using a **Fountain** gives you bonus damage resist from faraway enemies.               |
 | Divine Law                 | **Blind**-afflicted foes are also more susceptible to damage.                          |
 | Golden Fleece              | From now on, gain a reroll for every 100 coin collected.                               |
@@ -30,5 +31,10 @@ Apollo's keepsake is the Shining Lyre, which guarantees the next boon found to b
 
 ------------------------------------
 # Duo Boons
-
+| Boon                       | God          | Description                                                                            |
+| -------------------------- | ------------ | -------------------------------------------------------------------------------------- |
+| Famed Duet                 | Artemis      | Your *Call** fires twelve beams instead of one.                                        | 
+| War Song                   | Ares         | Your **Flash Bomb** inflicts **Doom**.                                                 |
+| Hyacinth                   | Aphrodite    | Foes inflicted with **Blind** and **Weak** shatter at 10% health.                      | 
+| Chilling Melody            | Demeter      | Your **Blind** effects do not expire when foes miss.                                   | 
 
