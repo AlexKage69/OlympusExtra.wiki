@@ -6,7 +6,7 @@ Apollo's signature curse is **Blind**: For at least 3 seconds, victims have a 50
 # Flash Bomb
 Apollo's signature cast is **Flash Bomb**: After detonating, inflict **Blind** on foes in an area for 3 seconds.
 
--------------------
+------------------------------------
 # Boons 
 
 | Boon                       | Description                                                                            |
@@ -17,3 +17,18 @@ Apollo's signature cast is **Flash Bomb**: After detonating, inflict **Blind** o
 | Blinding Bomb              | Your **Cast** launches a **Flash Bomb**.                                               |
 | Melodic Concert            | Using a **Fountain** gives you bonus damage resist from faraway enemies.               |
 | Divine Law                 | **Blind**-afflicted foes are also more susceptible to damage.                          |
+| Golden Fleece              | From now on, gain a reroll for every 100 coin collected.                               |
+| Future Sight               | From now on, gain a reroll for every X boons received.                                 | 
+| Icarus Wings               | After you take damage, damage foes around you and inflict **Blind**.                   |
+| Wishing Well               | Using a **Fountain** gives you extra coin.                                             | 
+| Panacea's Elixir           | Enemies inflicted with **Blind** have a chance to drop health when killed.             |
+| **Purest Light**           | Your **Blind** effect how have a greater miss chance.                                  |
+
+------------------------------------
+# Keepsake 
+Apollo's keepsake is the Shining Lyre, which guarantees the next boon found to be from Apollo, and increases the rarity of his blessings.
+
+------------------------------------
+# Duo Boons
+
+
