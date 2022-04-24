@@ -23,7 +23,7 @@ Apollo's signature cast is **Flash Bomb**: After detonating, inflict **Blind** o
 | Icarus Wings               | After you take damage, damage foes around you and inflict **Blind**.                   |
 | Wishing Well               | Using a **Fountain** gives you extra coin.                                             | 
 | Panacea's Elixir           | Enemies inflicted with **Blind** have a chance to drop health when killed.             |
-| **Purest Light**           | Your **Blind** effect how have a greater miss chance.                                  |
+| ***Purest Light***         | Your **Blind** effect how have a greater miss chance.                                  |
 
 ------------------------------------
 # Keepsake 
