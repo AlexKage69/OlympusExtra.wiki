@@ -36,6 +36,6 @@ Apollo's keepsake is the Shining Lyre, which guarantees the next boon found to b
 | Famed Duet                 | Artemis      | Your **Call** fires twelve beams instead of one.                                        | 
 | War Song                   | Ares         | Your **Flash Bomb** inflicts **Doom**.                                                 |
 | Hyacinth                   | Aphrodite    | Foes inflicted with **Blind** and **Weak** shatter at 10% health.                      | 
-| Chilling Melody            | Demeter      | Your **Blind** effects do not expire when foes miss.                                   | 
+| Chilling Melody            | Demeter      | Your **Blind** effects do not expire after foes miss.                                   | 
 
 More duo boons are coming soon!
