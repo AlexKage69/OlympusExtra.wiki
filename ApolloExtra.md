@@ -8,7 +8,7 @@ Apollo's signature cast is **Flash Bomb**: After detonating, inflict **Blind** o
 
 ------------------------------------
 # Keepsake 
-Apollo's keepsake is the Shining Lyre, which guarantees the next boon found to be from Apollo, and increases the rarity of his blessings.
+Apollo's keepsake is the **Shining Lyre**, which guarantees the next boon found to be from Apollo, and increases the rarity of his blessings.
 
 ------------------------------------
 # Boons 
