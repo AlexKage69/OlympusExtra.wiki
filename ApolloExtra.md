@@ -1,7 +1,7 @@
 Welcome to ApolloExtra. Introducing Apollo, the God of Music, the Sun, and Healing! 
 
 # Signature Curse
-Apollo's signature curse is **Blind**: For at least 3 seconds, victims have a 50% chance to miss their next attack. 
+Apollo's signature curse is **Blind**: For at least 3 seconds, victims have a 40% chance to miss their next attack. 
 
 # Signature Cast
 Apollo's signature cast is **Flash Bomb**: After detonating, inflict **Blind** on foes in an area for 3 seconds.
@@ -33,9 +33,11 @@ Apollo's keepsake is the **Shining Lyre**, which guarantees the next boon found 
 # Duo Boons
 | Boon                       | God          | Description                                                                            |
 | -------------------------- | ------------ | -------------------------------------------------------------------------------------- |
-| Famed Duet                 | Artemis      | Your **Call** fires twelve beams instead of one.                                        | 
+| Archery Lessons            | Athena       | After Deflecting, receive less damage from faraway attacks.                            | 
+| Famed Duet                 | Artemis      | Your **Call** fires twelve beams instead of one.                                       | 
 | War Song                   | Ares         | Your **Flash Bomb** inflicts **Doom**.                                                 |
-| Hyacinth                   | Aphrodite    | Foes inflicted with **Blind** and **Weak** shatter at 10% health.                      | 
-| Chilling Melody            | Demeter      | Your **Blind** effects do not expire after foes miss.                                   | 
-
-More duo boons are coming soon!
+| Hyacinth                   | Aphrodite    | Foes inflicted with **Blind** and **Weak** shatter at 30% health.                      | 
+| Chilling Melody            | Demeter      | Your **Blind** effects do not expire after foes miss.                                  |                        
+| Disco Party / Festive Bomb | Dionysus     | Using your cast causes a Festive Fog/Flash bomb to spawn on top Zagreus.               |
+| Sea Chantey                | Poseidon     | Deal +10% more damage to bosses but also receive +5% from them.                        |
+| Master Bolt                | Zeus         | Blinded foes are also struck by lightning every second.                                     |
