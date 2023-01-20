@@ -41,6 +41,7 @@ Apollo's keepsake is the **Shining Lyre**, which guarantees the next boon found 
 | Disco Party / Festive Bomb | Dionysus     | Using your cast causes a Festive Fog/Flash bomb to spawn on top Zagreus.               |
 | Sea Chantey                | Poseidon     | Deal +10% more damage to bosses but also receive +5% from them.                        |
 | Master Bolt                | Zeus         | Blinded foes are also struck by lightning every second.                                     |
+------------------------------------
 ![Hades 2023-01-19 22_52_24](https://user-images.githubusercontent.com/44212358/213614466-df8186de-b584-4096-b3c7-5a34382b676b.png)
 ![Hades 2023-01-19 22_52_29](https://user-images.githubusercontent.com/44212358/213614488-4f9917f9-88a3-404a-95b9-7ec8e84bb977.png)
 ![Hades 2023-01-19 22_52_32](https://user-images.githubusercontent.com/44212358/213614493-fea5c41f-dbbd-4535-af62-e43f48f07556.png)
