@@ -2,7 +2,7 @@
 > _“	I come all this way to help you out, and the first thing you do is confuse me with my sister? Not the best first impression, Cousin.	„_
 > ~ _Apollo_
 
-**Apollo** is the Olympian God of light. He also entwines with music, poetry, and foresight. He offers boons to Zagreus that inflict her signature Status Curse, Blind. He makes fountain interaction better and gives bonus while enemies are blinded. He offers healing options and gives away rerolls.
+**Apollo** is the Olympian God of light. He also entwines with music, poetry, and foresight. He offers boons to Zagreus that inflict his signature Status Curse, Blind. He makes fountain interaction better and gives bonus while enemies are blinded. He offers healing options and gives away rerolls.
 
 His signature Status Curse is Blind, which gives a chance 40% for afflicted enemies' damage to miss. While enemies are blinded, they may get more damage or drop healing food.
 
@@ -23,22 +23,27 @@ Apollo's favor requires Zagreus to unlocks Music Sheets with Orpheus. It trigger
 
 ------------------------------------
 # Boons 
+Terms
+Blind: For 5 Sec., victim have a 40% chance to miss their next attack.
+Protection: Damage from distant foes is less effective.
+Flash Bomb: Detonates after a brief moment, inflicting **Blind** on foes in the area for 5 Sec.
 
 | Boon | Description | Rarity | Notes | Prerequisites |
 | - | - | - | - | - |
-| Blinding Strike            | Your **Attack** deals more damage and inflicts **Blind**.                              |
-| Blinding Flourish          | Your **Special** deals more damage and inflicts **Blind**.                             |
-| Radiant Dash               | Your **Dash** creates a circle of light that damages foes and inflicts **Blind**.      | 
-| Blinding Bomb              | Your **Cast** launches a **Flash Bomb**.                                               |
-| Apollo's Aid               | Your **Call** fires a beam while **Invulnerable** for a few seconds.                   |
-| Melodic Concert            | Using a **Fountain** gives you bonus damage resist from faraway enemies.               |
-| Divine Law                 | **Blind**-afflicted foes are also more susceptible to damage.                          |
-| Golden Fleece              | From now on, gain a reroll for every 100 coin collected.                               |
-| Future Sight               | From now on, gain a reroll for every X boons received.                                 | 
-| Icarus Wings               | After you take damage, damage foes around you and inflict **Blind**.                   |
-| Wishing Well               | Using a **Fountain** gives you extra coin.                                             | 
-| Panacea's Elixir           | Enemies inflicted with **Blind** have a chance to drop health when killed.             |
-| ***Purest Light***         | Your **Blind** effect how have a greater miss chance.                                  |
+| Blinding Strike | Your **Attack** deals more damage and inflicts **Blind**. | Attack Damage: +10%/+20%/+30%/+40% | Tier 1 | None
+| Blinding Flourish | Your **Special** deals more damage and inflicts **Blind**. | Special Damage: +10%/+20%/+30%/+40% | Tier 1 | None
+| Radiant Dash | Your **Dash** summons light where you started, dealing damage and inflicting **Blind**. | Light Damage: 15/20/25/30 | Tier 1 | None
+| Blinding Bomb | Your **Cast** launches a **Flash Bomb**. | Cast Damage: | Tier 1, Not Aspect of Beowulf | None
+| Brilliant Flare | Your **Cast** launches a **Flash Bomb**. | Cast Damage: | Tier 1 | Unique to Aspect of Beowulf
+| Apollo's Aid | Your **Call** fires a beam while **Invulnerable** for a few seconds.              |
+| Melodic Concert            | Using a **Fountain** gives you bonus damage resist from faraway enemies.          |
+| Divine Law                 | **Blind**-afflicted foes are also more susceptible to damage.                     |
+| Golden Fleece              | From now on, gain a reroll for every 100 coin collected.                          |
+| Future Sight               | From now on, gain a reroll for every X boons received.                            | 
+| Icarus Wings               | After you take damage, damage foes around you and inflict **Blind**.              |
+| Wishing Well               | Using a **Fountain** gives you extra coin.                                        | 
+| Panacea's Elixir           | Enemies inflicted with **Blind** have a chance to drop health when killed.        |
+| ***Purest Light***         | Your **Blind** effect how have a greater miss chance.                             |
 
 ------------------------------------
 # Duo Boons
@@ -78,3 +83,19 @@ Apollo's favor requires Zagreus to unlocks Music Sheets with Orpheus. It trigger
 
 
 
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
