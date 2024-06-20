@@ -64,38 +64,3 @@ Flash Bomb: Detonates after a brief moment, inflicting **Blind** on foes in the 
 ![Hades 2023-01-19 22_52_37](https://user-images.githubusercontent.com/44212358/213614499-18dcc799-465b-466a-9bd5-0c96395e0b30.png)
 ![Hades 2023-01-19 22_52_40](https://user-images.githubusercontent.com/44212358/213614507-6688c223-5bd6-4a92-9bf8-71d51673e12e.png)
 ![Hades 2023-01-19 22_52_44](https://user-images.githubusercontent.com/44212358/213614516-4ee4e288-e56d-45bb-838a-d4982d2b91c9.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-
-***
-
-***
-
-***
-
-***
-
-***
-
-***
-
-***
