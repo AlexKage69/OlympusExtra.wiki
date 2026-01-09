@@ -10,7 +10,7 @@ Listen to the story of Chronos. After several dialogs with Hera and gifts, you s
 ![HeraBoons](https://github.com/user-attachments/assets/31a2ac06-98d6-40cb-a35c-7e5b831665b6)
 
 ## Additional Quest
-<img width="1600" height="700" alt="Hades 2026-01-09 9_04_14 AM" src="https://github.com/user-attachments/assets/2f51a3eb-eb30-4e53-be49-fab17e3223af" />
+<img width="1000" height="600" alt="Hades 2026-01-09 9_04_14 AM" src="https://github.com/user-attachments/assets/2f51a3eb-eb30-4e53-be49-fab17e3223af" />
 
 ## New Mechanic
 Hera can refuse to give you a boon if you don't pick her in a god trial. This can be seen twice throughout the game.
