@@ -26,5 +26,4 @@ Get Forgiven 7 times during God Trials. you should unlock the affinity.
 * Purchase "Flames, Deathlike" and go back to Hestia to finish the quest
 
 ## New Mechanic
-Forgiveness: 
-
+**Forgiveness:** If you don't pick Hestia, she might forgive you. You will then skip the god trial and receive your reward directly. Once you did it with Hestia once, you can get forgiven by other gods if they go against Hestia (You pick Hestia). Hestia will also forgive you another time. All gods can only forgive once per game (Except Hestia which is twice). Every time you pick Hestia over another god, the chance of that god forgiving you are increased by 20%. Making it 100% chance to be forgiven by that god after 5 times by picking Hestia.
