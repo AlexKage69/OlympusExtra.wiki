@@ -13,4 +13,4 @@ Listen to the story of Chronos. After several dialogs with Hera and gifts, you s
 <img width="1000" height="600" alt="Hades 2026-01-09 9_04_14 AM" src="https://github.com/user-attachments/assets/2f51a3eb-eb30-4e53-be49-fab17e3223af" />
 
 ## New Mechanic
-Hera can refuse to give you a boon if you don't pick her in a god trial. This can be seen twice throughout the game.
+**Denied:** Hera can refuse to give you a boon if you don't pick her in a god trial. This can be seen twice throughout the game.
