@@ -3,6 +3,9 @@
 ## Unlock Requirements
 Hera unlocks when you have met Zeus once and purchase the house contract "Urns of Wealth, Lesser" and "Plunder, Lesser". Like any gods if it's the only one you haven't seen, it will be forced on you on your next run.
 
+## Unlock Affinity Gauge
+Listen to the story of Chronos. After several dialogs with Hera and gifts, you should unlock the affinity.
+
 ## Overview
 ![HeraBoons](https://github.com/user-attachments/assets/31a2ac06-98d6-40cb-a35c-7e5b831665b6)
 
